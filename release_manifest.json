@@ -1,0 +1,96 @@
+{
+  "created_utc": "2026-12-20T20:34:27.652168+00:00",
+  "files": {
+    ".nojekyll": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "assets/app.js": {
+      "sha256": "a5e6a2a2fc81c8cad6f0d5779c52d9c78dc4daaf3efe882e69bff5d091b317ee",
+      "size": 8557
+    },
+    "assets/brand-banner-dark.webp": {
+      "sha256": "026e432c7febfaae102b42162991a5ed63e89863f95dca37273498a1a9296c50",
+      "size": 29388
+    },
+    "assets/brand-banner.webp": {
+      "sha256": "dd7ab21629ba91b0bd60698974392edc90a8319dc525fc387eb9a9209e4d8c62",
+      "size": 29056
+    },
+    "assets/brand-symbol.svg": {
+      "sha256": "e9fd64bc73cb7356060be1e106c34c93648877c7a7a37cfe4762564bd4fb6baf",
+      "size": 1803
+    },
+    "assets/data-loader.js": {
+      "sha256": "df53cbf9aad4027033a02dd709fa6c9367308151c4a5181d52e6a8a85bb7c368",
+      "size": 6517
+    },
+    "assets/explorers.js": {
+      "sha256": "2254ddf39237d571327a31483776da03071335a4d4428fc3c6db9b9d77782460",
+      "size": 12946
+    },
+    "assets/extended.js": {
+      "sha256": "ea09f25cd44f3a9bfed191a18569f7ffeae1b0df83adcda7b32e76364e4370c5",
+      "size": 31943
+    },
+    "assets/favicon.svg": {
+      "sha256": "c84c048b86829665ba0d0b95429964f80f1f7b6b5c7760c4c65bc8bf60584740",
+      "size": 1960
+    },
+    "assets/frequencies.js": {
+      "sha256": "5ac45efa90c83a961c7139e9f086d9fe951b103e93cdf53dfd7ae8a42cfaf287",
+      "size": 1281
+    },
+    "assets/i18n.js": {
+      "sha256": "e55c14e19d10be5c25c43ad5ed73eb0f0fa2c319d20841427e7a8024e66b6786",
+      "size": 136712
+    },
+    "assets/navigation.js": {
+      "sha256": "4ce40ae186d5303d6b0f38225c2ee88934cd7ff9bc722040fb962fca07720d82",
+      "size": 6331
+    },
+    "assets/plotly.min.js": {
+      "sha256": "e2b0f77ee8156ff9d525852fe4acb7bfe7d85e8a2e1da0523f6d16209b848968",
+      "size": 4838938
+    },
+    "assets/pro.js": {
+      "sha256": "e94fd9f9ed4c69880b6291ac510827cf00419612dda2e847ba84bad68a7fffd3",
+      "size": 13208
+    },
+    "assets/relations.js": {
+      "sha256": "0b89270ccb923a85c22165227e955cc9ce8521cadcd20daca76542a4f99f67d9",
+      "size": 7495
+    },
+    "assets/style.css": {
+      "sha256": "f1c43d5b44de7ab4dea526d74144e4e8be5a23a275b58faadb5f670606128fcb",
+      "size": 69650
+    },
+    "assets/theme-init.js": {
+      "sha256": "4552a2db63040cce8d09eb087ef07c9ba8c33d07a92b0860ae98706b64df294b",
+      "size": 213
+    },
+    "assets/validation.js": {
+      "sha256": "7dfc8714e4483422576d6758ab22e0a6fb1e5866be2110b701db5036c62a5ff7",
+      "size": 2859
+    },
+    "data/agora.json": {
+      "sha256": "b1946aa6d1388c1eef24bd088385b0be4d33e30b951c844e1616e3d6c382cb64",
+      "size": 1234321
+    },
+    "data/frequencies.json": {
+      "sha256": "44a9c3c83334b8a1df293a9712ed69c9553e9c0f0f6a4417df660f232aac3e49",
+      "size": 2805302
+    },
+    "data/relations.json": {
+      "sha256": "5c3b95fbee6d4b1cbb8c6b964f0156c0aa52eb258832407f6557bf7fc2f89512",
+      "size": 154
+    },
+    "index.html": {
+      "sha256": "093c35ecf1e3ced5689762a3c3e700a337620d5f7e3c1e882765f5a0583cf839",
+      "size": 35596
+    }
+  },
+  "format": "agorametrics-release-v1",
+  "release_id": "20261220_212836",
+  "scientific_run": "20261129T132355_928197Z"
+}
