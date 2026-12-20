@@ -36,11 +36,6 @@ const dateFormat = new Intl.DateTimeFormat(AM_LANG === 'fr' ? 'fr-FR' : 'en-GB',
 const displayDate = iso => dateFormat.format(new Date(iso + 'T00:00:00Z'));
 table('coverage',['Institution','First observed date','Last observed date'],
   D.coverage.map(r => [label(r[0]), displayDate(r[1]), displayDate(r[2])]));
-const metadataLabels = AM_LANG === 'fr'
-  ? ['Traitement des données', 'Période de référence des analyses historiques', 'Période commune du site']
-  : ['Data run', 'Reference period for historical analyses', 'Shared period on the website'];
-$('provenance').textContent = [D.run, D.common.join(' – '), WEB_COMMON.join(' – ')]
-  .map((value, i) => metadataLabels[i] + ' · ' + value).join('\n');
 
 function clearFixedLegend(id){document.getElementById(id+'-legend')?.remove();}
 function renderFixedLegend(id,rows){

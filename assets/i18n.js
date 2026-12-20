@@ -668,9 +668,7 @@ Object.assign(AM_FR, {
   "ParlaCAP version used": "Version de ParlaCAP utilisée",
   "Policy topic classification": "Classification des thèmes politiques",
   "Scientific references": "Références scientifiques",
-  "Technical details and reproducibility": "Détails techniques et reproductibilité",
-  "Neither model received additional training on this corpus. The emotion model uses eight independent sigmoid outputs. The topic model is based on XLM-R-Parla and uses a softmax over 22 classes. Analyses of continuous scores and threshold-based frequencies answer different questions.": "Aucun des deux modèles n’a été réentraîné sur ce corpus. Le modèle émotionnel utilise huit sorties sigmoïdes indépendantes. Le modèle thématique repose sur XLM-R-Parla et applique une fonction softmax à 22 classes. Les analyses de scores continus et les fréquences de détection par seuil répondent à des questions différentes.",
-  "To reproduce a comparison, record the data version, institutions, filters, dates, reference window and inclusion rules.": "Pour reproduire une comparaison, relever la version des données, les institutions, les filtres, les dates, la fenêtre de référence et les critères de calcul."
+  "Both models were used as released by their authors, without further training on these parliamentary speeches.": "Les deux modèles ont été utilisés tels que publiés par leurs auteurs, sans réentraînement sur les discours du corpus."
 });
 Object.assign(AM_FR,{"Window eligibility check not satisfied.":"Les critères d’admissibilité de la fenêtre ne sont pas satisfaits."});
 const AM_LANG = AM_PARAMS.get('lang') === 'fr' ? 'fr' : 'en';
