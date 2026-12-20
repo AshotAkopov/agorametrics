@@ -1,13 +1,13 @@
 {
-  "created_utc": "2026-12-20T20:34:27.652168+00:00",
+  "created_utc": "2026-12-20T21:19:46.201566+00:00",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "size": 0
     },
     "assets/app.js": {
-      "sha256": "a5e6a2a2fc81c8cad6f0d5779c52d9c78dc4daaf3efe882e69bff5d091b317ee",
-      "size": 8557
+      "sha256": "a98b7393da2afb7a1e875f9c312883494df3d793c8b75b5c07c0ba1c90835b8f",
+      "size": 8914
     },
     "assets/brand-banner-dark.webp": {
       "sha256": "026e432c7febfaae102b42162991a5ed63e89863f95dca37273498a1a9296c50",
@@ -42,8 +42,8 @@
       "size": 1281
     },
     "assets/i18n.js": {
-      "sha256": "e55c14e19d10be5c25c43ad5ed73eb0f0fa2c319d20841427e7a8024e66b6786",
-      "size": 136712
+      "sha256": "011c2584f82eb9f8773d365aa043956fd145136455fbf03483d2b8646894b44a",
+      "size": 143291
     },
     "assets/navigation.js": {
       "sha256": "4ce40ae186d5303d6b0f38225c2ee88934cd7ff9bc722040fb962fca07720d82",
@@ -62,8 +62,8 @@
       "size": 7495
     },
     "assets/style.css": {
-      "sha256": "f1c43d5b44de7ab4dea526d74144e4e8be5a23a275b58faadb5f670606128fcb",
-      "size": 69650
+      "sha256": "39944779cb055fe2ca65b24b9670e8df0dbab611f71502d13c9a0d56432223a1",
+      "size": 71161
     },
     "assets/theme-init.js": {
       "sha256": "4552a2db63040cce8d09eb087ef07c9ba8c33d07a92b0860ae98706b64df294b",
@@ -86,11 +86,11 @@
       "size": 154
     },
     "index.html": {
-      "sha256": "093c35ecf1e3ced5689762a3c3e700a337620d5f7e3c1e882765f5a0583cf839",
-      "size": 35596
+      "sha256": "79f658d5d738fb8d6384f6f326769db321f1c4e4fb781557996578cfc5a2fc2e",
+      "size": 34636
     }
   },
   "format": "agorametrics-release-v1",
-  "release_id": "20261220_212836",
+  "release_id": "20261220_221444",
   "scientific_run": "20261129T132355_928197Z"
 }

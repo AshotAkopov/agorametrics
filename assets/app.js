@@ -31,7 +31,16 @@ function match(r,f){return f.level==='source'?r[1]:country(r[1])}function aggreg
   $(id).innerHTML='<table class="matrix"><thead><tr><th scope="col">'+esc(tr('Policy theme'))+'</th>'+cols.map((x,j)=>`<th scope="col">${esc(tr(x))}${isEmotionMatrix?`<small class="matrix-max">${esc(tr('Max'))} ${fmt(columnMax[j],precision)}</small>`:''}</th>`).join('')+'</tr></thead><tbody>'+rows.map((t,i)=>'<tr><th scope="row">'+esc(tr(t))+'</th>'+cols.map((c,j)=>cell(values[i][j],t,c,i,j)).join('')+'</tr>').join('')+'</tbody></table>';
   $(id).querySelectorAll('button:not(:disabled)').forEach(b=>b.onclick=()=>click(+b.dataset.i,+b.dataset.j));
 }
-table('coverage',['Institution','First observed date','Last observed date'],D.coverage.map(r=>[label(r[0]),r[1],r[2]]));$('provenance').textContent=(AM_LANG==='fr'?'Référence des données : ':'Data reference: ')+D.run+' · '+(AM_LANG==='fr'?'Période historique : ':'Historical period: ')+D.common.join(' – ')+' · '+(AM_LANG==='fr'?'Période commune du site : ':'Website shared period: ')+WEB_COMMON.join(' – ')+'.';
+const dateFormat = new Intl.DateTimeFormat(AM_LANG === 'fr' ? 'fr-FR' : 'en-GB',
+  {day:'numeric', month:'short', year:'numeric', timeZone:'UTC'});
+const displayDate = iso => dateFormat.format(new Date(iso + 'T00:00:00Z'));
+table('coverage',['Institution','First observed date','Last observed date'],
+  D.coverage.map(r => [label(r[0]), displayDate(r[1]), displayDate(r[2])]));
+const metadataLabels = AM_LANG === 'fr'
+  ? ['Traitement des données', 'Période de référence des analyses historiques', 'Période commune du site']
+  : ['Data run', 'Reference period for historical analyses', 'Shared period on the website'];
+$('provenance').textContent = [D.run, D.common.join(' – '), WEB_COMMON.join(' – ')]
+  .map((value, i) => metadataLabels[i] + ' · ' + value).join('\n');
 
 function clearFixedLegend(id){document.getElementById(id+'-legend')?.remove();}
 function renderFixedLegend(id,rows){
