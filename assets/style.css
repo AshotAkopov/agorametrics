@@ -479,3 +479,65 @@ body{padding-top:var(--header-height)}
   #method #coverage :is(th,td),#method .am-rules :is(th,td){font-size:.79rem;padding:.5rem .22rem;overflow-wrap:anywhere}
   #method #coverage :is(th,td):first-child {width:40%}
 }
+
+/* Sur ordinateur, le bandeau et le pied reprennent les axes du menu. */
+@media screen and (min-width: 901px) {
+  :root {
+    --bottom-row-height: 74px;
+    --menu-inset: 13px;
+  }
+
+  /* Centrer la marque dans la colonne de navigation sans élargir le menu. */
+  .brand-band {
+    padding-left: 0;
+    column-gap: 0;
+  }
+  .brand-band .brand {
+    flex: 0 0 calc(var(--sidebar-width) - 1px);
+    justify-content: center;
+    gap: 8px;
+  }
+  .brand-band .brand-symbol { width: 44px; }
+  .brand-band .brand-wordmark { font-size: 22px; }
+  .brand-band .brand-tagline {
+    padding-left: clamp(18px, 3vw, 46px);
+  }
+
+  /* Garder le sélecteur de langue visible sur les écrans peu hauts. */
+  .sidebar {
+    padding-inline: var(--menu-inset);
+    padding-bottom: 0;
+  }
+  .sidebar nav {
+    flex: 0 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+  }
+  .sidebar-actions { flex: none; }
+  .sidebar-settings {
+    width: auto;
+    margin-inline: calc(-1 * var(--menu-inset));
+    padding: 0 var(--menu-inset);
+    align-items: center;
+  }
+  .sidebar-settings,
+  .workspace.footer {
+    box-sizing: border-box;
+    min-height: var(--bottom-row-height);
+    padding-block: 0;
+    border-top: 1px solid var(--line);
+  }
+  .workspace.footer {
+    align-items: center;
+    justify-content: center;
+  }
+  main.workspace {
+    min-height: calc(100vh - var(--header-height) - var(--bottom-row-height));
+  }
+}
+
+@media screen and (min-width: 901px) and (max-width: 1150px) {
+  .brand-band .brand { gap: 6px; }
+  .brand-band .brand-symbol { width: 38px; }
+  .brand-band .brand-wordmark { font-size: 19px; }
+}
