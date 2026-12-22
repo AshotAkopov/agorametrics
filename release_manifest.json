@@ -1,9 +1,13 @@
 {
-  "created_utc": "2026-12-22T11:02:59.803303+00:00",
+  "created_utc": "2026-12-22T11:45:41.565727+00:00",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "size": 0
+    },
+    "assets/agorametrics-og.jpg": {
+      "sha256": "b5cc0c3ac6131e159bc211fcd608dd9786cf8339794a6b3955c2d2caa81ffe2a",
+      "size": 144055
     },
     "assets/app.js": {
       "sha256": "4f2bf8a0ea2e5af91b1a8a026dae587eb045d9cda9febae1450f529b94519fad",
@@ -62,8 +66,8 @@
       "size": 7495
     },
     "assets/style.css": {
-      "sha256": "e25243115465c34da18abbf7add0c7a55d2fbda62052dd8c73eadd17a860f9ac",
-      "size": 72575
+      "sha256": "28efe41e5d4257bf939fb6badf4eed43f7b9a97a39775586abb2994aeef1026f",
+      "size": 73486
     },
     "assets/theme-init.js": {
       "sha256": "4552a2db63040cce8d09eb087ef07c9ba8c33d07a92b0860ae98706b64df294b",
@@ -86,11 +90,11 @@
       "size": 154
     },
     "index.html": {
-      "sha256": "52548daafc5c7e2310497154d1200702535332203f4c6d135410749e5e33a45d",
-      "size": 34039
+      "sha256": "9e4c368c44f56a7701e9a130233012469354b306a70bc1b1fb516a9c7bde4a4c",
+      "size": 35427
     }
   },
   "format": "agorametrics-release-v1",
-  "release_id": "20261222_105547",
+  "release_id": "20261222_113520",
   "scientific_run": "20261129T132355_928197Z"
 }

@@ -541,3 +541,33 @@ body{padding-top:var(--header-height)}
   .brand-band .brand-symbol { width: 38px; }
   .brand-band .brand-wordmark { font-size: 19px; }
 }
+
+
+/* AgoraMetrics — hauteur commune du pied et de la zone de langue. */
+:root { --am-foot: 50px; --am-lang: 28px; }
+@media (pointer: coarse), (max-width: 900px) {
+  :root { --am-foot: 60px; --am-lang: 40px; }
+}
+@media screen and (min-width: 901px) {
+  :root { --bottom-row-height: var(--am-foot); }
+  #sidebar .sidebar-actions { padding-top: 6px; }
+}
+@media screen and (max-width: 900px) {
+  #sidebar { padding-bottom: 0; }
+  #sidebar .sidebar-settings {
+    min-height: var(--am-foot);
+    align-items: center;
+    padding-block: 0;
+  }
+  .workspace.footer { min-height: var(--am-foot); padding-block: 0; }
+}
+#sidebar #languageToggle button {
+  min-height: var(--am-lang);
+  padding: 3px 8px;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.25;
+  border-radius: 6px;
+}
+#sidebar #languageToggle button[aria-pressed=true] { font-weight: 700; }
+.workspace.footer .footer-wordmark { font-size: 16px; }
